@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bp0xy5gepxtt8"]
+
+[ext_resource type="Material" uid="uid://mtuckjlae1l" path="res://assets/materials/wood_floor.tres" id="1_mr7gh"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_nb5qc"]
+size = Vector3(5, 0.1, 5)
+
+[node name="Main" type="Node3D" unique_id=868625282]
+
+[node name="House" type="Node3D" parent="." unique_id=703531909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.375)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="House" unique_id=777837921]
+material_override = ExtResource("1_mr7gh")
+mesh = SubResource("BoxMesh_nb5qc")
