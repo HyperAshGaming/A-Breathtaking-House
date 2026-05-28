@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c2byn86ihq2s1"]
+
+[ext_resource type="Material" uid="uid://bcq4d6o2cgu1g" path="res://assets/materials/wood_door.tres" id="1_u1njh"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_85g3d"]
+size = Vector3(0.1, 5, 2)
+
+[node name="doorHinge" type="Node3D" unique_id=1425666266]
+transform = Transform3D(-4.3711392e-08, 0, -1.0000001, 0, 1, 0, 1.0000001, 0, -4.3711392e-08, 0, 0, 0)
+
+[node name="doorMesh" type="MeshInstance3D" parent="." unique_id=1302589055]
+transform = Transform3D(1, 0, -1.0658141e-14, 0, 1, 0, 1.0658141e-14, 0, 1, -1.0828144e-07, 0, -1)
+material_override = ExtResource("1_u1njh")
+mesh = SubResource("BoxMesh_85g3d")
+skeleton = NodePath("../..")

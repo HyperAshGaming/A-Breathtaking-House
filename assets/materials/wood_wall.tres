@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://jmh5gwmodpuh"]
+
+[ext_resource type="Texture2D" uid="uid://dxpol52vleddy" path="res://assets/materials/dark_wood_4k/textures/dark_wood_diff_4k.jpg" id="1_vcwmx"]
+[ext_resource type="Texture2D" uid="uid://i5qg5nhagjrn" path="res://assets/materials/dark_wood_4k/textures/dark_wood_disp_4k.png" id="2_conxm"]
+[ext_resource type="Texture2D" uid="uid://b70ml8vuc3c80" path="res://assets/materials/dark_wood_4k/textures/dark_wood_nor_gl_4k.exr" id="3_v431m"]
+[ext_resource type="Texture2D" uid="uid://d1ujabuefiu0k" path="res://assets/materials/dark_wood_4k/textures/dark_wood_rough_4k.exr" id="4_adskp"]
+
+[resource]
+albedo_texture = ExtResource("1_vcwmx")
+metallic = 1.0
+metallic_texture = ExtResource("2_conxm")
+roughness_texture = ExtResource("4_adskp")
+normal_enabled = true
+normal_texture = ExtResource("3_v431m")

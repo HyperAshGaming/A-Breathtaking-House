@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bcq4d6o2cgu1g"]
+
+[ext_resource type="Texture2D" uid="uid://boqctly4qedp8" path="res://assets/materials/wooden_panels_4k/textures/wooden_panels_diff_4k.jpg" id="1_0x8ry"]
+[ext_resource type="Texture2D" uid="uid://brfnko182h2xi" path="res://assets/materials/wooden_panels_4k/textures/wooden_panels_disp_4k.png" id="2_b8ptw"]
+[ext_resource type="Texture2D" uid="uid://dxpa4ab8fss1h" path="res://assets/materials/wooden_panels_4k/textures/wooden_panels_nor_gl_4k.exr" id="3_av7qt"]
+[ext_resource type="Texture2D" uid="uid://uvvdofn5xe1r" path="res://assets/materials/wooden_panels_4k/textures/wooden_panels_rough_4k.exr" id="4_ov8ak"]
+
+[resource]
+albedo_texture = ExtResource("1_0x8ry")
+metallic = 1.0
+metallic_texture = ExtResource("2_b8ptw")
+roughness_texture = ExtResource("4_ov8ak")
+normal_enabled = true
+normal_texture = ExtResource("3_av7qt")
+uv1_scale = Vector3(3, 3, 3)
